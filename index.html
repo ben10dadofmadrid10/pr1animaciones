@@ -1,0 +1,43 @@
+<html>
+
+<head>
+ 
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ejercicio 1 - Cambio de color</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    <h2>🎨 Ejercicio 1: Botón animado con cambio de color</h2>
+
+    <button id="btnColor" class="btn">Cambiar Color</button>
+
+    <footer>Animaciones DOM con JavaScript | Ejercicio 1</footer>
+  </div>
+
+  <script>
+
+    let colores = ["blue", "red", "green", "purple"];
+    let indiceColor = 0;
+
+    function cambiarColor() {
+      let boton = document.getElementById("btnColor");
+      boton.style.backgroundColor = colores[indiceColor];
+
+      indiceColor++;
+
+      if (indiceColor >= colores.length) {
+        indiceColor = 0; 
+      }
+
+      console.log("Color aplicado:", boton.style.backgroundColor);
+    }
+
+    document.getElementById("btnColor").onclick = cambiarColor;
+
+    console.log("Script cargado correctamente → Ejercicio 1");
+  </script>
+
+</body>
+</html>
